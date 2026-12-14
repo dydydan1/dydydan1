@@ -1,65 +1,35 @@
-![Profile header](./assets/header.svg)
+<img src="./assets/header.svg" alt="Dy Ann Razonado - Full-Stack Developer" width="100%" />
 
-Full-stack developer focused on building clean and functional web applications.  
-React.js · Node.js · Express.js · MySQL  
+Full-stack developer focused on building clean and functional web applications.<br />
+React.js · Node.js · Express.js · MySQL<br />
+[LinkedIn](https://www.linkedin.com/in/razonado-dy-ann-4a7011352/) · [Portfolio](https://dydydan1.github.io/Portfolio-Website/)
 
-[LinkedIn](https://www.linkedin.com/in/razonado-dy-ann-4a7011352/)
-[Portfolio](https://dydydan1.github.io/Portfolio-Website/)
+### Tech stack
 
----
+<table>
+  <tr>
+    <td valign="top"><b>Frontend</b></td>
+    <td valign="top"><b>Backend</b></td>
+    <td valign="top"><b>Database</b></td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="https://skillicons.dev/icons?i=react,nextjs,js,typescript,html,css,tailwind,bootstrap&theme=dark" alt="React.js, Next.js, JavaScript, TypeScript, HTML, CSS, Tailwind CSS, Bootstrap" width="351" /></td>
+    <td valign="top"><img src="https://skillicons.dev/icons?i=nodejs,express,java,py,cs,cpp&theme=dark" alt="Node.js, Express.js, Java, Python, C#, C++" width="261" /></td>
+    <td valign="top"><img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres&theme=dark" alt="MySQL, MongoDB, PostgreSQL" width="126" /></td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Cloud, Dev Tools &amp; Platforms</b></td>
+    <td valign="top"><b>AI Development Tools</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="https://skillicons.dev/icons?i=git,github,postman,aws,vercel,docker,figma,vscode&theme=dark" alt="Git, GitHub, Postman, AWS, Vercel, Docker, Figma, Visual Studio Code" width="351" /></td>
+    <td valign="top"><img src="./assets/ai-tools.svg" alt="Codex, Claude, Ollama" width="126" /></td>
+    <td></td>
+  </tr>
+</table>
 
-## Tech stack
+### Certifications
 
-**Frontend**  
-<img src="https://skillicons.dev/icons?i=react,typescript&theme=dark" alt="React.js and TypeScript" />
-
-**Backend**  
-<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js and Express.js" />
-
-**Database**  
-<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" alt="MySQL and MongoDB" />
-
-**Tools & Platforms**  
-<img src="https://skillicons.dev/icons?i=git,github,postman,aws,figma,vscode&theme=dark" alt="Git, GitHub, Postman, AWS, Figma, and VS Code" />
-
-## Selected projects
-
-### 01 — Full-stack Todo List
-
-A task manager built with React.js, Node.js, Express.js, and MySQL.
-
-[View project →](https://github.com/dydydan1/CRUD_REACT)
-
-### 02 — ASG GymHub
-
-Capstone project focused on creating a better gym experience.
-
-[View project →](https://github.com/dydydan1/Gymhub)
-
-### 03 — X-Icon Garage
-
-A web application built for X-Icon Garage.
-
-[View project →](https://github.com/dydydan1/X-Icon_Garage_Landing_Page)
-
-### 04 — RayPark
-
-An Arduino-based parking system designed to help monitor and manage available parking spaces.
-
-[View project →](https://github.com/dydydan1/RayParkPartialPrototype)
-
-### 05 — CrumbCoded
-
-CrumCoded is a QR-based digital greeting platform that lets customers create personalized surprise messages for their loved ones through scannable QR codes.
-
-[View project →](https://github.com/dydydan1/CakeSurprise)
-
-
-## Certifications
-
-- **Java**  
-  [View certificate (PDF) →](./Java%20Fundamentals.pdf)
-
-- **Full Stack Web Development** — Udemy  
-  [View certificate (PDF) →](./UDEMY_CERTIFICATE.pdf)
-
+- **Java** — [View certificate (PDF) →](./Java%20Fundamentals.pdf)
+- **Full Stack Web Development** — Udemy · [View certificate (PDF) →](./UDEMY_CERTIFICATE.pdf)
