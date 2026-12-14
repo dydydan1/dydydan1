@@ -2,7 +2,7 @@
 
 <img src="./header1.svg" alt="Dy Ann Razonado - Full-Stack Developer" width="100%" />
 
-Full-stack developer focused on building clean and functional web applications.
+<img src="./tagline.svg" alt="Full-stack developer focused on building clean and functional web applications." width="760" />
 
 [LinkedIn ↗](https://www.linkedin.com/in/razonado-dy-ann-4a7011352/) · [Portfolio ↗](https://dydydan1.github.io/Portfolio-Website/)
 
