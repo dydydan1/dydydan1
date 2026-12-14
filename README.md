@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Dy Ann Razonado - Full-Stack Developer" width="100%" />
+<img src="./header1.svg" alt="Dy Ann Razonado - Full-Stack Developer" width="100%" />
 
 Full-stack developer focused on building clean and functional web applications.
 
