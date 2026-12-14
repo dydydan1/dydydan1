@@ -2,9 +2,9 @@
 
 <img src="./assets/header.svg" alt="Dy Ann Razonado - Full-Stack Developer" width="100%" />
 
-<img src="./assets/intro.svg" alt="Full-stack developer focused on building clean and functional web applications. React.js, Node.js, Express.js, MySQL" width="800" />
+Full-stack developer focused on building clean and functional web applications.
 
-[LinkedIn](https://www.linkedin.com/in/razonado-dy-ann-4a7011352/) · [Portfolio](https://dydydan1.github.io/Portfolio-Website/)
+[LinkedIn ↗](https://www.linkedin.com/in/razonado-dy-ann-4a7011352/) · [Portfolio ↗](https://dydydan1.github.io/Portfolio-Website/)
 
 ### 🛠️ Tech Stack
 
